@@ -1,0 +1,116 @@
+.home-page {
+  min-height: 100vh;
+  background-color: #0d0d0d;
+}
+
+.home-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 85vh;
+  padding: 2rem;
+}
+
+.sos-container {
+  text-align: center;
+}
+
+.sos-emoji {
+  font-size: 8rem;
+  cursor: pointer;
+  animation: pulse 1.5s infinite;
+  filter: drop-shadow(0 0 30px rgba(192, 57, 43, 0.6));
+  transition: filter 0.2s;
+}
+
+.sos-emoji:hover {
+  filter: drop-shadow(0 0 50px rgba(231, 76, 60, 0.9));
+}
+
+@keyframes pulse {
+  0%   { transform: scale(1); }
+  50%  { transform: scale(1.15); }
+  100% { transform: scale(1); }
+}
+
+.sos-title {
+  font-size: 3.5rem;
+  font-weight: 800;
+  color: white;
+  margin-top: 1.5rem;
+  letter-spacing: -1px;
+}
+
+.sos-title span {
+  color: #C0392B;
+}
+
+.sos-intro {
+  color: #888;
+  margin-top: 0.75rem;
+  font-size: 1.1rem;
+  letter-spacing: 0.5px;
+}
+
+.sos-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(192, 57, 43, 0.15);
+  border: 1px solid rgba(192, 57, 43, 0.3);
+  color: #E74C3C;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: 20px;
+  margin-top: 1.5rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.sos-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #E74C3C;
+  animation: blink 1.5s infinite;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.2; }
+}
+
+/* Map */
+.map-container {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 0 2rem 3rem;
+}
+
+.map-title {
+  color: white;
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+.gmaps-btn {
+  margin-top: 1rem;
+  width: 100%;
+  padding: 12px;
+  background: #4285F4;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.gmaps-btn:hover {
+  background: #2b6ed4;
+  transform: translateY(-2px);
+}
