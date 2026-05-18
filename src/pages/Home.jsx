@@ -1,5 +1,5 @@
 import Navbar from '../components/Navbar'
-import SosButton from '../components/SosButton'
+import SosButton from "../components/SOSButton";
 import Map from '../components/Map'
 import '../styles/home.css'
 
