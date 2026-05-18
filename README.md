@@ -1,16 +1,85 @@
-# React + Vite
+# 🚨 SOS App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A web application designed to help people in emergency situations. Users fill out a form and instantly get access to relevant emergency contacts based on their situation — whether it's a medical emergency, security threat, or harassment.
 
-Currently, two official plugins are available:
+## 🌐 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+[View the app on Vercel](https://sos-app.vercel.app)
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
 
-## Expanding the ESLint configuration
+- 📋 **Emergency Form** — Fill in your situation to get the right contacts
+- 🏥 **Medical Contacts** — Quick access to medical emergency services
+- 🔒 **Security Contacts** — Reach security and police services instantly
+- 🛑 **Harassment Contacts** — Find the right support for harassment situations
+- 📱 **Responsive Design** — Works on mobile and desktop
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🛠️ Tech Stack
+
+**Frontend:**
+- React + Vite
+- React Router
+- CSS Modules
+
+**Backend:**
+- MongoDB (database)
+
+---
+
+## 🚀 Getting Started (Run Locally)
+
+### Prerequisites
+- Node.js installed
+- MongoDB installed and running locally
+
+### Installation
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/kintaa411/sos-app.git
+   cd sos-app
+   ```
+
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
+
+3. **Set up environment variables**
+
+   Create a `.env.local` file in the root folder:
+   ```
+   MONGODB_URI=mongodb://localhost:27017/sos-app
+   ```
+
+4. **Start the app**
+   ```bash
+   npm run dev
+   ```
+
+5. Open [http://localhost:5173](http://localhost:5173) in your browser
+
+---
+
+## 📁 Project Structure
+
+```
+sos-app/
+├── src/
+│   ├── components/       # Reusable components (Navbar, SOSButton, Map...)
+│   ├── pages/            # App pages (Home, Emergency, Contacts)
+│   └── styles/           # CSS files
+├── .env.local            # Environment variables (not pushed to GitHub)
+├── .gitignore
+└── vite.config.js
+```
+
+---
+
+## 👨‍💻 Author
+
+- GitHub: [@kintaa411](https://github.com/kintaa411)
