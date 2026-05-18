@@ -32,29 +32,28 @@ export default function Map() {
   if (!position) return <p style={{ color: 'white' }}>Getting your location... 📍</p>
 
   return (
-    <div>
-      <MapContainer
-        center={position}
-        zoom={15}
-        style={{ height: '400px', width: '100%', borderRadius: '16px' }}
-      >
-        <TileLayer
-          url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
-        />
-        <Marker position={position}>
-          <Popup>📍 You are here</Popup>
-        </Marker>
-      </MapContainer>
-
-      
-        <a href={`https://www.google.com/maps?q=${position[0]},${position[1]}`}
-        target="_blank"
-        rel="noreferrer"
-      >
-        <button className="gmaps-btn">
-          🗺️ Open in Google Maps
-        </button>
-      </a>
-    </div>
-  )
+  <div>
+    <MapContainer
+      center={position}
+      zoom={15}
+      style={{ height: '400px', width: '100%', borderRadius: '16px' }}
+    >
+      <TileLayer
+        url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
+      />
+      <Marker position={position}>
+        <Popup>📍 You are here</Popup>
+      </Marker>
+    </MapContainer>
+    
+    <a href={`https://www.google.com/maps?q=${position[0]},${position[1]}`}
+      target="_blank"
+      rel="noreferrer"
+    >
+      <button className="gmaps-btn">
+        🗺️ Open in Google Maps
+      </button>
+    </a>
+  </div>
+)
 }
